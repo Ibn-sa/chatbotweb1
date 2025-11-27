@@ -4,7 +4,7 @@ import json
 
 st.set_page_config(
     page_title="Buddy - Your Personal Chatbot",
-    page_icon="🤖",
+    page_icon="",
     layout="wide"
 )
 
@@ -90,3 +90,4 @@ if prompt := st.chat_input("Type your message here..."):
     
     # Add assistant response to chat history
     st.session_state.messages.append({"role": "assistant", "content": bot_response})
+
